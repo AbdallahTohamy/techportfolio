@@ -1,6 +1,10 @@
 # Abdallah El Tohamy — Portfolio
 
-Next.js (App Router) site with a small backend for the contact form.
+My personal portfolio: experience, products I have built, client reviews and skills, with a working contact form.
+
+**Live:** https://portfolio-ivory-nine-82.vercel.app
+
+Built with Next.js (App Router), React and Framer Motion, with a small backend for the contact form.
 
 ```bash
 npm install
@@ -22,7 +26,7 @@ rate limits per IP. It then sends two emails through Gmail SMTP (templates in `l
 1. A notification to `CONTACT_NOTIFY_EMAIL` with the request, where Reply goes straight to the visitor.
 2. A confirmation to the visitor saying you will get back to them within a few days.
 
-Set these in `.env.local` locally and in **Netlify > Site configuration > Environment variables**:
+Set these in `.env.local` locally and in your host's environment variables (Vercel or Netlify):
 
 | Variable | Purpose |
 | --- | --- |
@@ -30,7 +34,7 @@ Set these in `.env.local` locally and in **Netlify > Site configuration > Enviro
 | `GMAIL_APP_PASSWORD` | A Google App Password for that account (Google Account > Security > App passwords) |
 | `CONTACT_NOTIFY_EMAIL` | Where new requests are announced |
 | `NEXT_PUBLIC_GA_ID` | Google Analytics 4 ID (optional) |
-| `NEXT_PUBLIC_SITE_URL` | Public URL for canonical links and the sitemap, if not the Netlify URL (optional) |
+| `NEXT_PUBLIC_SITE_URL` | Public URL for canonical links and the sitemap, if not the deployment URL (optional) |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console verification token (optional) |
 
 Without the Gmail variables the form still works but asks visitors to email directly.
@@ -42,4 +46,4 @@ Metadata, Open Graph/Twitter cards, `robots.txt`, `sitemap.xml`, a web manifest 
 
 ## Deploy
 
-Netlify builds it automatically from `netlify.toml` (Next.js runtime, Node 22).
+The live site runs on Vercel. A `netlify.toml` (Next.js runtime, Node 22) is also included for deploying on Netlify.
